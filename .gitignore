@@ -1,0 +1,12 @@
+# Editor settings (PyCharm)
+.idea/
+
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+
+# Created when the app runs (contain user names / session data)
+user_data/
+usernames.dat
+usernames_all.dat

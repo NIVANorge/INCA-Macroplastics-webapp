@@ -1,0 +1,10 @@
+# Keep Linux line endings for all text files (scripts and model inputs run on Linux)
+* text=auto eol=lf
+
+# Binary files
+*.so binary
+*.dll binary
+*.xlsx binary
+*.png binary
+*.jpg binary
+*.pdf binary
