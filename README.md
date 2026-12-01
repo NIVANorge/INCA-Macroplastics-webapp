@@ -7,9 +7,17 @@ catchments, with user-adjustable waste management scenarios.
 
 The app is `docs/INCA_Macro_WSL.py`.
 
+## Development Status
+
+This project is currently under active development.
+
+Current development work focuses on code corrections, improving code organisation and portability, refining the application structure, and extending its functionality, including the integration of additional social components.
+
+The repository will be updated as development progresses. Some features and components may therefore be incomplete or subject to change.
+
 ## Credits
 - Web interface originally developed by François Clayer, Norwegian Institute for Water Research (NIVA).
-- Corrections and portable setup: Areti Balkoni, NIVA (2026).
+- Corrections, maintenance, further development and portable setup: Areti Balkoni, NIVA (2026).
 - Model: [INCA-Macroplastics in Mobius](https://github.com/NIVANorge/Mobius/tree/master/Applications/IncaMacroplastics_soil).
   Publication: [Clayer et al. (2024)](https://doi.org/10.1088/1748-9326/ad163f)
 
