@@ -376,10 +376,10 @@ def main():
     status = container.empty()
     ts = time.time()
     usernames_all = pd.read_csv(INCA_BASE + 'usernames_all.dat', delimiter='\t', index_col=False)
-    usernames = pd.read_csv(INCA_BASE + 'usernames.dat', delimiter='\t', index_col=False)
+    usernames = pd.read_csv(INCA_BASE + 'usernames.dat', delimiter='\t', index_col=False, dtype={'name': str})
     old_users = usernames[ts - usernames['time'] > 7200]
     if len(old_users):
-        for idx in old_users['name']:
+        for idx in old_users['name'].dropna().astype(str):
             if os.path.exists(INCA_BASE + 'user_data/'+idx+'/'):
                 dele_path = INCA_BASE + 'user_data/'+idx+'/'
                 for entry in os.scandir(dele_path):
